@@ -1,0 +1,11 @@
+# Ignore everything
+*
+
+# Except .claude and .agents
+!.claude/
+!.claude/**
+!.agents/
+!.agents/**
+
+# Keep this file
+!.gitignore
